@@ -1,0 +1,79 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "IBM Plex Sans", sans-serif;
+  cursor: none;
+  overflow-x: hidden;
+}
+
+:root {
+  --main-theme: #0f1c28;
+  --heading: #ff4c4c;
+  --sub-heading: #ffe9b3;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #292929f1;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--main-theme);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--main-theme);
+}
+
+.cursor {
+  width: 42px;
+  height: 42px;
+  border: 2px solid rgba(255, 255, 255, 0.5);
+  border-radius: 50%;
+  position: absolute;
+  z-index: 99999999999999;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  transition: width 0.5s ease, height 0.5s ease;
+  backdrop-filter: blur(2px) saturate(180%);
+  -webkit-backdrop-filter: blur(16px) saturate(180%);
+}
+
+.img-hovered {
+  border: 2px solid #ffffff;
+  width: 75px;
+  height: 75px;
+  background: #ffffff3e;
+  backdrop-filter: blur(5) saturate(180%);
+  -webkit-backdrop-filter: blur(16px) saturate(180%);
+  background-color: rgba(255, 255, 255, 0.405);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.flex-centre {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.heading {
+  color: var(--heading);
+  text-transform: uppercase;
+  text-align: center;
+}
+
+.subheading {
+  text-align: center;
+  margin: 0.5em;
+  margin-bottom: 1em;
+  color: var(--sub-heading);
+  letter-spacing: 0.1em;
+  font-weight: 500;
+}
